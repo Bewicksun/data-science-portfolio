@@ -3,50 +3,56 @@ layout: default
 title: Jiawei Sun — Data Science Portfolio
 ---
 
-# Jiawei Sun (Bewick)
+I’m Jiawei Sun (Bewick), a University of Macau student studying data science and visualization. My CISC7204 work uses official statistics to compare economic, environmental, and tourism trends.
 
-I am studying Data Science and Data Visualization at the University of Macau. This portfolio presents my CISC7204 work on transforming official statistics into reproducible analyses and clear visual explanations.
+**Technical skills**
 
-**Technical skills demonstrated:** Python · pandas · Matplotlib · data cleaning and validation · baseline normalization · descriptive statistics · visual communication · Git and GitHub Pages.
+Python, pandas, Matplotlib, Jupyter, data validation, time-series normalization, and reproducible analysis.
 
-## Featured project: Macao Tourism and Gaming Recovery
+## Semester Project · GDP and CO₂ per person in East Asia
 
-**Research question:** Did visitor arrivals and gaming revenue recover at the same pace relative to 2019?
+**Research question**
 
-**Status:** Ongoing. The current Assignment 2 descriptive analysis is complete; further interpretation is planned.
+Did territorial CO₂ emissions per person rise or fall as real GDP per person grew in China, Japan, and South Korea between 2000 and 2022?
 
-![Annual recovery indices of Macao visitor arrivals and gaming revenue, 2019–2025](assets/01_annual_recovery.png)
+![Japan's cumulative GDP per person and CO₂ per person changes, shown for the full period and two subperiods](assets/semester-japan-period-growth.png)
 
-In 2025, visitor arrivals reached **101.7%** of their 2019 total, while nominal gross gaming revenue reached **84.6%**. The two indicators recovered at different rates.
+Japan’s real GDP per person rose **17.8%** while its CO₂ emissions per person fell **17.0%**, showing absolute per-capita decoupling. In China and South Korea, both indicators rose, with income growing faster than emissions. South Korea showed absolute decoupling in 2010–2022.
 
-![Monthly recovery compared with the corresponding month in 2019](assets/02_monthly_recovery.png)
+We matched 69 country-year observations from World Bank and Global Carbon Project data, compared cumulative growth, and tested alternative endpoints. The analysis covers territorial fossil and industrial CO₂. It cannot determine the effects of individual policies or capture the emissions embodied in imports.
 
-Monthly analysis adds an important qualification: visitor arrivals exceeded their corresponding 2019 level in only **6 of 12 months in 2025**. Gaming revenue remained below its baseline throughout the 36 study months. The average monthly gap grew from **9.3 percentage points in 2023** to **17.2 in 2025**.
+**Status:** Completed analysis by CISC7204 Class B, Team 01.
 
-**Methods:** Combine official visitor and gaming statistics, validate monthly keys and annual totals, normalize against 2019, and compare trends and distributions using four charts.
+[Semester Project notebook, figures, data sources and reproduction steps](https://github.com/Bewicksun/data-science-project/tree/main/semester-project)
 
-**Limitation:** Aggregate trends do not explain causation or spending per visitor. Revenue is not adjusted for inflation, and same-month comparisons cannot fully remove seasonal or holiday effects.
+## Assignment 01 · Macao recovery by year
 
-[View the project, code, data sources and reproduction instructions on GitHub](https://github.com/Bewicksun/data-science-project)
+**Research question**
 
-## How to read the recovery indices
+How far did Macao visitor arrivals and gross gaming revenue recover from their 2019 levels?
 
-**Classmate question:** Why do visitor arrivals and gaming revenue use the same index, and does the gap mean that each visitor spent less on gaming?
+![Annual visitor arrivals and gaming revenue relative to 2019](assets/assignment-01-annual-recovery.png)
 
-Both series are divided by their own 2019 baseline and multiplied by 100. An index of **100** means the same level as the baseline; **80** means 20% below it. The annual chart uses 2019 annual totals, while the monthly chart uses the corresponding month in 2019. This makes relative recovery comparable despite the different original units.
+I indexed the two annual series against their own 2019 totals. In 2025, arrivals reached **101.7%** of the baseline and nominal gaming revenue reached **84.6%**. Annual totals conceal differences across months.
 
-The gap does **not** measure individual spending. Arrivals count visits rather than unique people, and gaming revenue may include residents. These aggregate figures cannot establish why the indicators diverged.
+**Status:** Completed preliminary analysis.
 
-**Worked example:** If the visitor index is 100 and the gaming revenue index is 80, the recovery gap is **20 percentage points**. This does not mean that each visitor spent 20% less. Each index compares an aggregate measure with its own baseline.
+[Assignment 01 notebook and source notes](https://github.com/Bewicksun/data-science-project/tree/main/assignment-01)
 
-*Improvement record: a classmate asked how to compare the indices and whether the gap implied lower individual spending. Added a numerical example to make the distinction explicit.*
+## Assignment 02 · Macao recovery by month
 
-## Next steps
+**Research question**
 
-Continue collecting feedback on the clarity of the purpose, findings and limitations. Explore inflation adjustment and holiday timing before extending the interpretation.
+Did the recovery gap persist when arrivals and gaming revenue were compared with the corresponding month in 2019?
 
-## About this portfolio
+![Monthly visitor arrivals and gaming revenue relative to the same month in 2019](assets/02_monthly_recovery.png)
 
-Created for CISC7204 Practice 09, using my Assignment 2 Pair 01 project. AI assistance: OpenAI Codex helped prepare the repository documentation and portfolio setup.
+Visitor arrivals reached or exceeded their 2019 baseline in **six months of 2025**. Gaming revenue stayed below its same-month baseline throughout the **36 study months**. The average monthly gap grew from **9.3 percentage points in 2023** to **17.2 in 2025**.
+
+Each series uses its own baseline. If the visitor index is 100 and the gaming index is 80, the difference is 20 percentage points. Aggregate arrivals count visits, and gaming revenue can include residents, so these measures cannot establish spending per visitor.
+
+**Status:** Completed descriptive analysis by Assignment 02 Pair 01. Further work could test inflation adjustment and holiday timing.
+
+[Assignment 02 analysis, charts and reproduction steps](https://github.com/Bewicksun/data-science-project) · [Coursework modules](https://github.com/Bewicksun/CISC7204-MC64063-2026GitHub)
 
 [GitHub profile](https://github.com/Bewicksun) · [Portfolio source](https://github.com/Bewicksun/data-science-portfolio)
