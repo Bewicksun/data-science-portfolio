@@ -21,6 +21,10 @@ Japan’s real GDP per person rose **17.8%** while its CO₂ emissions per perso
 
 We matched 69 country-year observations from World Bank and Global Carbon Project data, compared cumulative growth, and tested alternative endpoints. The analysis covers territorial fossil and industrial CO₂. It cannot determine the effects of individual policies or capture the emissions embodied in imports.
 
+### My contribution
+
+I processed the project data and shared the prepared data with teammates building the presentation. My assigned developer-support responsibilities covered data auditing, figure design, sensitivity outputs, and independent checks of the calculations and notebook execution. The research design, analysis notebook, and findings are Team 01 outputs.
+
 **Status:** Completed analysis by CISC7204 Class B, Team 01.
 
 [Semester Project notebook, figures, data sources and reproduction steps](https://github.com/Bewicksun/data-science-project/tree/main/semester-project)
