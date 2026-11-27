@@ -37,7 +37,7 @@ I indexed the two annual series against their own 2019 totals. In 2025, arrivals
 
 **Status:** Completed preliminary analysis.
 
-[Assignment 01 notebook and source notes](https://github.com/Bewicksun/data-science-project/tree/main/assignment-01)
+[Assignment 01 coursework and proposal](https://github.com/Bewicksun/CISC7204-MC64063-2026GitHub/tree/main/cisc7204-Assgn01-2026-MC64063) · [Annual analysis](https://github.com/Bewicksun/CISC7204-MC64063-2026GitHub/tree/main/cisc7204-Assgn01-2026-MC64063/proposal)
 
 ## Assignment 02 · Macao recovery by month
 
@@ -53,6 +53,6 @@ Each series uses its own baseline. If the visitor index is 100 and the gaming in
 
 **Status:** Completed descriptive analysis by Assignment 02 Pair 01. Further work could test inflation adjustment and holiday timing.
 
-[Assignment 02 analysis, charts and reproduction steps](https://github.com/Bewicksun/data-science-project) · [Coursework modules](https://github.com/Bewicksun/CISC7204-MC64063-2026GitHub)
+[Assignment 02 analysis, charts and reproduction steps](https://github.com/Bewicksun/data-science-project) · [Assignment 02 coursework](https://github.com/Bewicksun/CISC7204-MC64063-2026GitHub/tree/main/cisc7204-Assgn02-2026-MC64063)
 
 [GitHub profile](https://github.com/Bewicksun) · [Portfolio source](https://github.com/Bewicksun/data-science-portfolio)
